@@ -1,0 +1,6 @@
+// src/config/env.js
+export const ENV = {
+    API_URL: import.meta.env.VITE_API_URL || '',
+    IS_DEV: import.meta.env.DEV,
+    STORAGE_PREFIX: 'app_'
+};

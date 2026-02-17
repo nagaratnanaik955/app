@@ -1,0 +1,114 @@
+/**
+ * KodNest Premium Build System — Global Layout
+ * [Top Bar] → [Context Header] → [Primary Workspace + Secondary Panel] → [Proof Footer]
+ */
+
+.kn-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--kn-background);
+}
+
+/* ─── Top Bar ─── */
+.kn-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--kn-space-2) var(--kn-space-4);
+  border-bottom: var(--kn-border);
+  background: var(--kn-background);
+  flex-shrink: 0;
+}
+
+.kn-top-bar__left {
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-body-size);
+  font-weight: 600;
+  color: var(--kn-text-primary);
+}
+
+.kn-top-bar__center {
+  font-size: var(--kn-caption-size);
+  color: var(--kn-text-primary);
+  opacity: 0.85;
+}
+
+.kn-top-bar__right {
+  /* Status badge lives here */
+}
+
+/* ─── Context Header ─── */
+.kn-context-header {
+  padding: var(--kn-space-4) var(--kn-space-4) var(--kn-space-3);
+  border-bottom: var(--kn-border);
+  flex-shrink: 0;
+}
+
+.kn-context-header h1 {
+  margin-bottom: var(--kn-space-1);
+}
+
+.kn-context-header__subtext {
+  font-size: var(--kn-body-size);
+  line-height: var(--kn-line-height-body);
+  color: var(--kn-text-primary);
+  opacity: 0.9;
+  max-width: var(--kn-text-max-width);
+}
+
+/* ─── Main content: Workspace + Panel ─── */
+.kn-main {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.kn-workspace {
+  flex: 0 0 var(--kn-workspace-ratio);
+  padding: var(--kn-space-4);
+  overflow: auto;
+}
+
+.kn-panel {
+  flex: 0 0 var(--kn-panel-ratio);
+  padding: var(--kn-space-4);
+  border-left: var(--kn-border);
+  background: var(--kn-background);
+  overflow: auto;
+}
+
+.kn-panel__title {
+  font-family: var(--kn-font-serif);
+  font-size: var(--kn-heading-size-md);
+  margin-bottom: var(--kn-space-2);
+}
+
+.kn-panel__step-desc {
+  font-size: var(--kn-body-size);
+  line-height: var(--kn-line-height-body);
+  margin-bottom: var(--kn-space-3);
+}
+
+.kn-panel__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--kn-space-1);
+  margin-top: var(--kn-space-2);
+}
+
+/* ─── Proof Footer (persistent bottom) ─── */
+.kn-proof-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--kn-space-3);
+  padding: var(--kn-space-2) var(--kn-space-4);
+  border-top: var(--kn-border);
+  background: var(--kn-background);
+  flex-shrink: 0;
+}
+
+.kn-proof-footer .kn-proof-checkbox {
+  margin: 0;
+}

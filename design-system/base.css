@@ -1,0 +1,79 @@
+/**
+ * KodNest Premium Build System — Base Styles
+ * No decorative fonts, no random sizes. Whitespace is part of design.
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background: var(--kn-background);
+  color: var(--kn-text-primary);
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-body-size-lg);
+  line-height: var(--kn-line-height-body);
+  letter-spacing: var(--kn-letter-spacing-body);
+}
+
+/* Text blocks: max width for readability */
+.kn-text-block {
+  max-width: var(--kn-text-max-width);
+}
+
+/* Headings — serif, large, confident, generous spacing */
+h1, .kn-heading-1 {
+  font-family: var(--kn-font-serif);
+  font-size: var(--kn-heading-size-xl);
+  font-weight: 600;
+  line-height: var(--kn-line-height-tight);
+  letter-spacing: var(--kn-letter-spacing-heading);
+  margin: 0 0 var(--kn-space-2) 0;
+}
+
+h2, .kn-heading-2 {
+  font-family: var(--kn-font-serif);
+  font-size: var(--kn-heading-size-lg);
+  font-weight: 600;
+  line-height: var(--kn-line-height-tight);
+  letter-spacing: var(--kn-letter-spacing-heading);
+  margin: 0 0 var(--kn-space-2) 0;
+}
+
+h3, .kn-heading-3 {
+  font-family: var(--kn-font-serif);
+  font-size: var(--kn-heading-size-md);
+  font-weight: 600;
+  line-height: var(--kn-line-height-tight);
+  margin: 0 0 var(--kn-space-1) 0;
+}
+
+p {
+  margin: 0 0 var(--kn-space-2) 0;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.kn-caption {
+  font-size: var(--kn-caption-size);
+  color: var(--kn-text-primary);
+  opacity: 0.85;
+}
+
+/* Transitions: 150–200ms, ease-in-out, no bounce */
+.kn-transition {
+  transition: color var(--kn-transition), background-color var(--kn-transition),
+    border-color var(--kn-transition), opacity var(--kn-transition),
+    box-shadow var(--kn-transition);
+}
